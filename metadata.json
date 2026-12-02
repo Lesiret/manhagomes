@@ -1,0 +1,6 @@
+{
+  "name": "A.R. — Organização administrativa, financeira e operacional",
+  "description": "Suporte remoto mensal para empresas e profissionais: organização administrativa, financeira e operacional por Manhã Gomes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,3464 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A.R. — Organização administrativa, financeira e operacional</title>
+    <meta
+      name="description"
+      content="Suporte remoto mensal para empresas e profissionais: organização administrativa, financeira e operacional, com entregas definidas e relatório ao final de cada mês. Por Manhã Gomes."
+    />
+    <meta property="og:title" content="A.R. — Organização administrativa, financeira e operacional" />
+    <meta
+      property="og:description"
+      content="Sua rotina em ordem, sem ampliar a equipe. Suporte remoto mensal por Manhã Gomes."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#6C6C4A" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" as="image" href="/src/assets/images/hero_editorial_banner_1796167855189.jpg" fetchpriority="high" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --bg: #f7f6f1;
+        --bg-band: #efede5;
+        --surface-white: #ffffff;
+        --surface-cream: #faf9f5;
+        --surface-glass: rgba(247, 246, 241, 0.88);
+        --olive: #6c6c4a;
+        --olive-hover: #59593c;
+        --olive-dark: #484830;
+        --olive-deep: #42422c;
+        --olive-ink: #2c2c1d;
+        --olive-muted: #6b6b4d;
+        --border: rgba(108, 108, 74, 0.16);
+        --border-strong: rgba(108, 108, 74, 0.36);
+        --shadow-sm: 0 4px 20px -6px rgba(44, 44, 29, 0.08);
+        --shadow-md: 0 18px 42px -16px rgba(44, 44, 29, 0.14);
+        --shadow-featured: 0 28px 56px -18px rgba(44, 44, 29, 0.34);
+        --radius-sm: 8px;
+        --radius-md: 14px;
+        --radius-lg: 20px;
+        --header-h: 60px;
+        --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+        --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      }
+
+      @media (min-width: 640px) {
+        :root {
+          --header-h: 72px;
+        }
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+        overflow-x: clip;
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg);
+        color: var(--olive-dark);
+        font-family: var(--font-sans);
+        font-size: 1rem;
+        line-height: 1.65;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: clip;
+      }
+
+      img,
+      svg {
+        display: block;
+        max-width: 100%;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        margin: 0;
+        color: var(--olive-ink);
+        font-family: var(--font-display);
+        font-weight: 600;
+        line-height: 1.16;
+        text-wrap: balance;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      ul,
+      ol {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--olive);
+        outline-offset: 3px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: 20px;
+      }
+
+      @media (min-width: 768px) {
+        .container {
+          padding-inline: 40px;
+        }
+      }
+
+      section {
+        scroll-margin-top: calc(var(--header-h) + 12px);
+        overflow-x: clip;
+      }
+
+      .site-header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 50;
+        height: var(--header-h);
+        background-color: var(--surface-glass);
+        -webkit-backdrop-filter: blur(16px);
+        backdrop-filter: blur(16px);
+        border-bottom: 1px solid var(--border);
+        transition: background-color 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
+      }
+
+      .site-header.is-scrolled {
+        background-color: rgba(247, 246, 241, 0.96);
+        box-shadow: 0 8px 28px -12px rgba(44, 44, 29, 0.14);
+      }
+
+      .header-inner {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      @media (min-width: 768px) {
+        .header-inner {
+          gap: 32px;
+        }
+      }
+
+      .brand-mark {
+        font-family: var(--font-display);
+        font-size: 1.375rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--olive-ink);
+        text-decoration: none;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      @media (min-width: 640px) {
+        .brand-mark {
+          font-size: 1.625rem;
+        }
+      }
+
+      .nav-desktop {
+        display: none;
+        align-items: center;
+        gap: 34px;
+      }
+
+      .nav-link {
+        position: relative;
+        font-size: 0.9375rem;
+        font-weight: 500;
+        color: var(--olive-dark);
+        text-decoration: none;
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding-block: 6px;
+        transition: color 0.18s var(--ease-out);
+      }
+
+      .nav-link::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 2px;
+        height: 1.5px;
+        background-color: var(--olive);
+        transform: scaleX(0);
+        transform-origin: left center;
+        transition: transform 0.24s var(--ease-out);
+      }
+
+      .nav-link:hover,
+      .nav-link:focus-visible,
+      .nav-link.is-active {
+        color: var(--olive-ink);
+      }
+
+      .nav-link:hover::after,
+      .nav-link:focus-visible::after,
+      .nav-link.is-active::after {
+        transform: scaleX(1);
+      }
+
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+
+      .header-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 32px;
+        padding: 6px 12px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--surface-cream);
+        background-color: var(--olive);
+        border-radius: 7px;
+        text-decoration: none;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: transform 0.18s var(--ease-out), background-color 0.18s var(--ease-out);
+      }
+
+      .header-cta:hover {
+        background-color: var(--olive-hover);
+        transform: translateY(-1px);
+      }
+
+      .mobile-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        padding: 0;
+        background: transparent;
+        border: 1px solid var(--border-strong);
+        border-radius: 7px;
+        color: var(--olive-ink);
+        cursor: pointer;
+        transition: background-color 0.18s var(--ease-out);
+      }
+
+      @media (min-width: 640px) {
+        .header-actions {
+          gap: 12px;
+        }
+
+        .header-cta {
+          min-height: 42px;
+          padding: 9px 20px;
+          font-size: 0.875rem;
+          border-radius: var(--radius-sm);
+        }
+
+        .mobile-toggle {
+          width: 44px;
+          height: 44px;
+          border-radius: var(--radius-sm);
+        }
+      }
+
+      .mobile-toggle:hover {
+        background-color: rgba(108, 108, 74, 0.08);
+      }
+
+      @media (min-width: 860px) {
+        .nav-desktop {
+          display: flex;
+        }
+        .mobile-toggle {
+          display: none;
+        }
+      }
+
+      .mobile-drawer {
+        position: fixed;
+        top: var(--header-h);
+        left: 0;
+        right: 0;
+        z-index: 49;
+        background-color: rgba(247, 246, 241, 0.98);
+        -webkit-backdrop-filter: blur(18px);
+        backdrop-filter: blur(18px);
+        border-bottom: 1px solid var(--border);
+        padding: 18px 20px 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-10px);
+        transition: opacity 0.22s var(--ease-out), transform 0.22s var(--ease-out);
+      }
+
+      .mobile-drawer.is-open {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+
+      .mobile-drawer a {
+        display: flex;
+        align-items: center;
+        min-height: 46px;
+        padding: 10px 14px;
+        border-radius: var(--radius-sm);
+        font-size: 1rem;
+        font-weight: 500;
+        color: var(--olive-ink);
+        text-decoration: none;
+        transition: background-color 0.15s ease;
+      }
+
+      .mobile-drawer a:hover {
+        background-color: rgba(108, 108, 74, 0.08);
+      }
+
+      .btn {
+        position: relative;
+        overflow: hidden;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        max-width: 100%;
+        min-height: 50px;
+        padding: 14px 20px;
+        font-family: var(--font-sans);
+        font-size: 0.9375rem;
+        font-weight: 600;
+        line-height: 1.25;
+        text-align: center;
+        text-decoration: none;
+        border-radius: var(--radius-sm);
+        border: 1.5px solid transparent;
+        cursor: pointer;
+        transition: transform 0.22s var(--ease-out), background-color 0.22s var(--ease-out),
+          border-color 0.22s var(--ease-out), color 0.22s var(--ease-out), box-shadow 0.22s var(--ease-out);
+      }
+
+      @media (min-width: 480px) {
+        .btn {
+          padding: 14px 26px;
+          white-space: nowrap;
+        }
+      }
+
+      .btn::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          110deg,
+          transparent 20%,
+          rgba(255, 253, 234, 0.3) 48%,
+          rgba(255, 253, 234, 0.45) 50%,
+          rgba(255, 253, 234, 0.3) 52%,
+          transparent 80%
+        );
+        transform: translateX(-125%);
+        transition: transform 0.68s var(--ease-out);
+        pointer-events: none;
+      }
+
+      .btn:hover::after,
+      .btn:focus-visible::after {
+        transform: translateX(125%);
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .btn:active {
+        transform: translateY(0);
+      }
+
+      .btn-primary {
+        background-color: var(--olive);
+        color: var(--surface-cream);
+        border-color: var(--olive);
+        box-shadow: 0 10px 24px -10px rgba(44, 44, 29, 0.42);
+      }
+
+      .btn-primary:hover {
+        background-color: var(--olive-hover);
+        border-color: var(--olive-hover);
+      }
+
+      .btn-cream {
+        background-color: var(--surface-cream);
+        color: var(--olive-ink);
+        border-color: var(--surface-cream);
+        box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.34);
+      }
+
+      .btn-cream::after {
+        background: linear-gradient(
+          110deg,
+          transparent 25%,
+          rgba(108, 108, 74, 0.18) 50%,
+          transparent 75%
+        );
+      }
+
+      .btn-cream:hover {
+        background-color: #ffffff;
+      }
+
+      .btn-glass-light {
+        background-color: rgba(250, 249, 245, 0.1);
+        color: var(--surface-cream);
+        border-color: rgba(250, 249, 245, 0.48);
+        -webkit-backdrop-filter: blur(8px);
+        backdrop-filter: blur(8px);
+      }
+
+      .btn-glass-light:hover {
+        background-color: rgba(250, 249, 245, 0.2);
+        border-color: var(--surface-cream);
+      }
+
+      @keyframes heroSlowDrift {
+        0% {
+          transform: scale(1) translate3d(0, 0, 0);
+        }
+        100% {
+          transform: scale(1.06) translate3d(-1%, -0.5%, 0);
+        }
+      }
+
+      .hero {
+        position: relative;
+        padding-top: var(--header-h);
+        padding-bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        overflow: hidden;
+        background: linear-gradient(180deg, #3c3c27 0%, #4e4e35 100%);
+      }
+
+      .hero-bg {
+        position: relative;
+        width: 100%;
+        height: clamp(210px, 55vw, 310px);
+        flex-shrink: 0;
+        z-index: 0;
+        overflow: hidden;
+        background: radial-gradient(circle at 75% 40%, #6c6c4a 0%, #484830 65%, #2c2c1d 100%);
+      }
+
+      .hero-bg-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 80% 56%;
+        will-change: transform;
+        animation: heroSlowDrift 22s ease-in-out infinite alternate;
+      }
+
+      .hero-bg.is-fallback .hero-bg-img {
+        display: none;
+      }
+
+      .hero-scrim {
+        position: absolute;
+        top: var(--header-h);
+        left: 0;
+        right: 0;
+        height: calc(clamp(210px, 55vw, 310px) + 2px);
+        z-index: 1;
+        background: linear-gradient(
+          180deg,
+          rgba(32, 32, 20, 0.06) 0%,
+          rgba(44, 44, 29, 0.14) 50%,
+          #3c3c27 100%
+        );
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 650px;
+        margin-top: -28px;
+      }
+
+      .hero-brand-lockup {
+        display: inline-flex;
+        flex-direction: column;
+        gap: 3px;
+        padding-bottom: 12px;
+        margin-bottom: 16px;
+        border-bottom: 1px solid rgba(255, 253, 234, 0.26);
+      }
+
+      .hero-brand-name {
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--surface-cream);
+        letter-spacing: 0.02em;
+      }
+
+      .hero-brand-sub {
+        font-size: 0.8125rem;
+        font-weight: 500;
+        color: rgba(255, 253, 234, 0.84);
+        letter-spacing: 0.01em;
+      }
+
+      .hero-title {
+        font-size: clamp(1.625rem, 6.8vw, 4.1rem);
+        line-height: 1.11;
+        letter-spacing: -0.025em;
+        color: var(--surface-cream);
+        margin-bottom: 14px;
+        text-shadow: 0 4px 28px rgba(0, 0, 0, 0.24);
+      }
+
+      .hero-lead {
+        font-size: 0.90625rem;
+        line-height: 1.6;
+        color: rgba(255, 253, 234, 0.9);
+        max-width: 56ch;
+        margin-bottom: 24px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      @media (max-width: 520px) {
+        .hero-actions .btn {
+          width: 100%;
+          min-height: 44px;
+          padding: 11px 18px;
+          font-size: 0.875rem;
+        }
+      }
+
+      @media (min-width: 900px) {
+        .hero {
+          min-height: min(92vh, 840px);
+          padding-top: calc(var(--header-h) + 56px);
+          padding-bottom: 72px;
+          flex-direction: row;
+          align-items: center;
+          background: var(--olive-deep);
+        }
+
+        .hero-bg {
+          position: absolute;
+          inset: 0;
+          height: auto;
+        }
+
+        .hero-bg-img {
+          object-position: 68% center;
+        }
+
+        .hero-scrim {
+          inset: 0;
+          height: auto;
+          background: linear-gradient(
+            98deg,
+            rgba(36, 36, 23, 0.9) 0%,
+            rgba(46, 46, 30, 0.78) 44%,
+            rgba(56, 56, 37, 0.36) 72%,
+            rgba(56, 56, 37, 0.14) 100%
+          );
+        }
+
+        .hero-content {
+          margin-top: 0;
+        }
+
+        .hero-brand-lockup {
+          gap: 4px;
+          padding-bottom: 18px;
+          margin-bottom: 24px;
+        }
+
+        .hero-brand-name {
+          font-size: 1.5rem;
+        }
+
+        .hero-brand-sub {
+          font-size: 0.9375rem;
+        }
+
+        .hero-title {
+          line-height: 1.09;
+          margin-bottom: 22px;
+        }
+
+        .hero-lead {
+          font-size: clamp(1.0625rem, 1.35vw, 1.1875rem);
+          line-height: 1.68;
+          margin-bottom: 36px;
+        }
+
+        .hero-actions {
+          gap: 14px;
+        }
+      }
+
+      .glow-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: var(--radius-md);
+        transition: transform 0.25s var(--ease-out), border-color 0.25s var(--ease-out),
+          box-shadow 0.25s var(--ease-out);
+      }
+
+      .glow-card::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        background: radial-gradient(
+          380px circle at var(--mx, 50%) var(--my, 50%),
+          rgba(108, 108, 74, 0.08),
+          transparent 65%
+        );
+        opacity: 0;
+        transition: opacity 0.28s ease;
+        pointer-events: none;
+      }
+
+      @media (hover: hover) and (pointer: fine) {
+        .glow-card:hover {
+          transform: translateY(-4px);
+          border-color: var(--border-strong);
+          box-shadow: var(--shadow-md);
+        }
+
+        .glow-card:hover::before {
+          opacity: 1;
+        }
+      }
+
+      .reveal,
+      .glow-card.reveal,
+      .custom-item.reveal {
+        opacity: 0;
+        transform: translate3d(0, 26px, 0) scale(0.985);
+        transition:
+          opacity 0.68s var(--ease-out) var(--reveal-delay, 0ms),
+          transform 0.72s var(--ease-out) var(--reveal-delay, 0ms),
+          background-color 0.22s var(--ease-out),
+          border-color 0.25s var(--ease-out),
+          box-shadow 0.25s var(--ease-out);
+        will-change: opacity, transform;
+      }
+
+      .reveal-left,
+      .glow-card.reveal-left,
+      .custom-item.reveal-left {
+        transform: translate3d(-20px, 0, 0) scale(0.985);
+      }
+
+      .reveal-right,
+      .glow-card.reveal-right,
+      .custom-item.reveal-right {
+        transform: translate3d(20px, 0, 0) scale(0.985);
+      }
+
+      @media (min-width: 768px) {
+        .reveal-left,
+        .glow-card.reveal-left,
+        .custom-item.reveal-left {
+          transform: translate3d(-34px, 0, 0) scale(0.985);
+        }
+
+        .reveal-right,
+        .glow-card.reveal-right,
+        .custom-item.reveal-right {
+          transform: translate3d(34px, 0, 0) scale(0.985);
+        }
+      }
+
+      .reveal.is-visible,
+      .glow-card.reveal.is-visible,
+      .custom-item.reveal.is-visible {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+
+      .reveal.is-settled,
+      .glow-card.reveal.is-settled,
+      .custom-item.reveal.is-settled {
+        transition-delay: 0ms !important;
+        transition-duration: 0.24s;
+        will-change: auto;
+      }
+
+      .section-pad {
+        padding-block: 48px;
+      }
+
+      @media (min-width: 640px) {
+        .section-pad {
+          padding-block: 72px;
+        }
+      }
+
+      @media (min-width: 960px) {
+        .section-pad {
+          padding-block: 104px;
+        }
+      }
+
+      .section-band {
+        background-color: var(--bg-band);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .section-heading {
+        font-size: clamp(1.45rem, 5.2vw, 2.65rem);
+        letter-spacing: -0.02em;
+        margin-bottom: 14px;
+      }
+
+      .section-intro {
+        font-size: 0.90625rem;
+        color: var(--olive-dark);
+        max-width: 66ch;
+        line-height: 1.62;
+      }
+
+      @media (min-width: 768px) {
+        .section-heading {
+          margin-bottom: 18px;
+        }
+
+        .section-intro {
+          font-size: 1.03125rem;
+          line-height: 1.68;
+        }
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        align-items: center;
+      }
+
+      @media (min-width: 920px) {
+        .about-grid {
+          grid-template-columns: minmax(0, 0.45fr) minmax(0, 0.55fr);
+          gap: 68px;
+        }
+      }
+
+      .about-visual-col,
+      .about-prose-col {
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .about-visual-col {
+        gap: 20px;
+      }
+
+      .about-photo-frame {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        border: 1px solid var(--border);
+        background: linear-gradient(135deg, #dfdcd0 0%, #6c6c4a 100%);
+        box-shadow: var(--shadow-md);
+      }
+
+      .about-photo-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.7s var(--ease-out);
+      }
+
+      @media (hover: hover) and (pointer: fine) {
+        .about-photo-frame:hover img {
+          transform: scale(1.03);
+        }
+      }
+
+      .about-photo-frame.is-fallback img {
+        display: none;
+      }
+
+      .about-tools-strip {
+        padding: 18px 2px;
+        border-top: 1px solid var(--border-strong);
+        border-bottom: 1px solid var(--border);
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .about-tools-label {
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--olive-muted);
+        letter-spacing: 0.01em;
+      }
+
+      .about-tools-list {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px 10px;
+        font-size: 0.90625rem;
+        font-weight: 600;
+        line-height: 1.45;
+        color: var(--olive-ink);
+      }
+
+      .tools-sep {
+        color: var(--olive);
+        opacity: 0.5;
+        font-weight: 400;
+        user-select: none;
+      }
+
+      .about-prose-col .section-heading {
+        margin-bottom: 16px;
+      }
+
+      .about-prose {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        font-size: 0.90625rem;
+        line-height: 1.64;
+        color: var(--olive-dark);
+      }
+
+      .about-prose p:first-child {
+        font-size: 0.96875rem;
+        font-weight: 500;
+        color: var(--olive-ink);
+      }
+
+      .audience-grid {
+        margin-top: 28px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+      }
+
+      @media (min-width: 740px) {
+        .audience-grid {
+          margin-top: 40px;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 24px;
+        }
+      }
+
+      .audience-card {
+        min-width: 0;
+        background-color: var(--surface-white);
+        border: 1px solid var(--border);
+        border-top: 2.5px solid var(--olive);
+        padding: 20px 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        box-shadow: var(--shadow-sm);
+      }
+
+      @media (min-width: 640px) {
+        .audience-card {
+          padding: 32px;
+          gap: 14px;
+        }
+      }
+
+      .audience-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 10px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .audience-num {
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--olive);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .audience-text {
+        font-size: 0.90625rem;
+        line-height: 1.6;
+        color: var(--olive-dark);
+      }
+
+      .audience-text strong {
+        color: var(--olive-ink);
+        font-weight: 600;
+      }
+
+      .programs-header {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        max-width: 68ch;
+      }
+
+      .programs-note {
+        font-size: 0.875rem;
+        color: var(--olive-muted);
+      }
+
+      @media (min-width: 768px) {
+        .about-tools-list {
+          font-size: 1rem;
+        }
+
+        .about-prose-col .section-heading {
+          margin-bottom: 24px;
+        }
+
+        .about-prose {
+          gap: 20px;
+          font-size: 1.0625rem;
+          line-height: 1.75;
+        }
+
+        .about-prose p:first-child {
+          font-size: 1.15rem;
+        }
+
+        .audience-num {
+          font-size: 1.375rem;
+        }
+
+        .audience-text {
+          font-size: 1rem;
+          line-height: 1.68;
+        }
+
+        .programs-header {
+          gap: 12px;
+        }
+
+        .programs-note {
+          font-size: 0.96875rem;
+        }
+      }
+
+      .programs-grid {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+        align-items: start;
+      }
+
+      @media (min-width: 1000px) {
+        .programs-grid {
+          margin-top: 48px;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 26px;
+        }
+      }
+
+      .program-card {
+        min-width: 0;
+        background-color: var(--surface-white);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        padding: 26px 20px;
+        display: flex;
+        flex-direction: column;
+        box-shadow: var(--shadow-sm);
+      }
+
+      @media (min-width: 640px) {
+        .program-card {
+          padding: 30px 28px;
+        }
+      }
+
+      .program-card-summary {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+
+      @media (min-width: 1000px) {
+        .program-card-summary {
+          min-height: 312px;
+        }
+      }
+
+      .program-card.is-featured {
+        background: linear-gradient(160deg, #6c6c4a 0%, #555539 100%);
+        border: 1px solid rgba(250, 249, 245, 0.24);
+        color: var(--surface-cream);
+        box-shadow: var(--shadow-featured);
+      }
+
+      .program-card.is-featured::before {
+        background: radial-gradient(
+          380px circle at var(--mx, 50%) var(--my, 50%),
+          rgba(250, 249, 245, 0.12),
+          transparent 65%
+        );
+      }
+
+      @media (min-width: 1000px) {
+        .program-card.is-featured:hover {
+          border-color: rgba(255, 253, 234, 0.45);
+        }
+      }
+
+      .program-eyebrow {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 30px;
+        padding-bottom: 10px;
+        margin-bottom: 16px;
+        border-bottom: 1px solid var(--border);
+        font-size: 0.8125rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: var(--olive);
+      }
+
+      .program-card.is-featured .program-eyebrow {
+        border-bottom-color: rgba(255, 253, 234, 0.25);
+        color: rgba(255, 253, 234, 0.94);
+      }
+
+      .program-title {
+        font-size: 1.3125rem;
+        margin-bottom: 12px;
+      }
+
+      .program-card.is-featured .program-title {
+        color: var(--surface-cream);
+      }
+
+      .program-for {
+        font-size: 0.875rem;
+        line-height: 1.56;
+        padding: 14px;
+        border-radius: var(--radius-sm);
+        background-color: var(--bg);
+        color: var(--olive-dark);
+        margin-bottom: 16px;
+        flex: 1;
+      }
+
+      .program-for strong {
+        color: var(--olive-ink);
+        font-weight: 600;
+      }
+
+      .program-card.is-featured .program-for {
+        background-color: rgba(255, 253, 234, 0.12);
+        color: rgba(255, 253, 234, 0.94);
+      }
+
+      .program-card.is-featured .program-for strong {
+        color: var(--surface-cream);
+      }
+
+      .program-list {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .program-list li {
+        min-width: 0;
+        display: grid;
+        grid-template-columns: 18px minmax(0, 1fr);
+        gap: 10px;
+        align-items: start;
+        font-size: 0.875rem;
+        line-height: 1.5;
+        color: var(--olive-ink);
+      }
+
+      .program-list svg {
+        margin-top: 3px;
+        color: var(--olive);
+        flex-shrink: 0;
+      }
+
+      .program-card.is-featured .program-list li {
+        color: var(--surface-cream);
+      }
+
+      .program-card.is-featured .program-list svg {
+        color: rgba(255, 253, 234, 0.92);
+      }
+
+      .program-meta-block {
+        padding-top: 18px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-size: 0.84375rem;
+        line-height: 1.55;
+      }
+
+      @media (min-width: 768px) {
+        .program-title {
+          font-size: 1.5rem;
+          margin-bottom: 16px;
+        }
+
+        .program-for {
+          font-size: 0.9375rem;
+          line-height: 1.6;
+          padding: 16px;
+          margin-bottom: 20px;
+        }
+
+        .program-list {
+          gap: 12px;
+        }
+
+        .program-list li {
+          font-size: 0.9375rem;
+          line-height: 1.52;
+        }
+
+        .program-meta-block {
+          padding-top: 20px;
+          gap: 12px;
+          font-size: 0.875rem;
+          line-height: 1.58;
+        }
+      }
+
+      .program-card.is-featured .program-meta-block {
+        border-top-color: rgba(255, 253, 234, 0.24);
+      }
+
+      .program-how {
+        color: var(--olive-dark);
+      }
+
+      .program-not {
+        color: var(--olive-muted);
+      }
+
+      .program-meta-block strong {
+        color: var(--olive-ink);
+        font-weight: 600;
+      }
+
+      .program-card.is-featured .program-how {
+        color: rgba(255, 253, 234, 0.94);
+      }
+
+      .program-card.is-featured .program-not {
+        color: rgba(255, 253, 234, 0.78);
+      }
+
+      .program-card.is-featured .program-meta-block strong {
+        color: var(--surface-cream);
+      }
+
+      .program-toggle {
+        width: 100%;
+        min-height: 46px;
+        padding: 11px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: var(--font-sans);
+        font-size: 0.90625rem;
+        font-weight: 600;
+        color: var(--olive-ink);
+        background-color: var(--bg);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        transition: background-color 0.2s var(--ease-out), border-color 0.2s var(--ease-out),
+          transform 0.18s var(--ease-out);
+      }
+
+      .program-toggle:hover {
+        background-color: var(--bg-band);
+        border-color: var(--olive);
+      }
+
+      .program-toggle svg {
+        flex-shrink: 0;
+        transition: transform 0.3s var(--ease-out);
+      }
+
+      .program-toggle[aria-expanded='true'] svg {
+        transform: rotate(180deg);
+      }
+
+      .program-card.is-featured .program-toggle {
+        color: var(--olive-ink);
+        background-color: var(--surface-cream);
+        border-color: var(--surface-cream);
+      }
+
+      .program-card.is-featured .program-toggle:hover {
+        background-color: #ffffff;
+      }
+
+      .program-details {
+        display: grid;
+        grid-template-rows: 0fr;
+        opacity: 0;
+        transition: grid-template-rows 0.36s var(--ease-out), opacity 0.28s var(--ease-out);
+      }
+
+      .program-card.is-expanded .program-details {
+        grid-template-rows: 1fr;
+        opacity: 1;
+      }
+
+      .program-details-inner {
+        overflow: hidden;
+      }
+
+      .program-details-body {
+        padding-top: 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+      }
+
+      .program-select-cta {
+        width: 100%;
+        min-height: 44px;
+        padding: 10px 16px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-family: var(--font-sans);
+        font-size: 0.875rem;
+        font-weight: 600;
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--olive);
+        background-color: var(--olive);
+        color: var(--surface-cream);
+        cursor: pointer;
+        transition: background-color 0.18s var(--ease-out), transform 0.18s var(--ease-out);
+      }
+
+      .program-select-cta:hover {
+        background-color: var(--olive-hover);
+        transform: translateY(-1px);
+      }
+
+      .program-card.is-featured .program-select-cta {
+        background-color: rgba(255, 253, 234, 0.14);
+        border-color: rgba(255, 253, 234, 0.45);
+        color: var(--surface-cream);
+      }
+
+      .program-card.is-featured .program-select-cta:hover {
+        background-color: rgba(255, 253, 234, 0.24);
+        border-color: var(--surface-cream);
+      }
+
+      .custom-band {
+        background: linear-gradient(150deg, #4b4b32 0%, #5c5c3e 52%, #6c6c4a 100%);
+        color: var(--surface-cream);
+      }
+
+      .custom-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px;
+        align-items: start;
+      }
+
+      @media (min-width: 920px) {
+        .custom-grid {
+          grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+          gap: 64px;
+        }
+      }
+
+      .custom-band h2 {
+        color: var(--surface-cream);
+        font-size: clamp(1.45rem, 5.2vw, 2.65rem);
+        margin-bottom: 14px;
+      }
+
+      .custom-band h2 span {
+        display: block;
+      }
+
+      .custom-lead {
+        color: rgba(255, 253, 234, 0.92);
+        font-size: 0.90625rem;
+        line-height: 1.62;
+        margin-bottom: 16px;
+      }
+
+      .custom-closing {
+        color: rgba(255, 253, 234, 0.86);
+        font-size: 0.875rem;
+        line-height: 1.58;
+        padding-top: 16px;
+        border-top: 1px solid rgba(255, 253, 234, 0.22);
+        margin-bottom: 22px;
+      }
+
+      .custom-grid > div,
+      .custom-list {
+        min-width: 0;
+      }
+
+      .custom-list {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+      }
+
+      .custom-item {
+        min-width: 0;
+        padding: 15px 16px;
+        background-color: rgba(255, 253, 234, 0.07);
+        border: 1px solid rgba(255, 253, 234, 0.2);
+        border-radius: var(--radius-md);
+        font-size: 0.875rem;
+        line-height: 1.52;
+        color: var(--surface-cream);
+        display: grid;
+        grid-template-columns: 24px minmax(0, 1fr);
+        gap: 12px;
+        align-items: start;
+        transition: transform 0.2s var(--ease-out), background-color 0.2s var(--ease-out),
+          border-color 0.2s var(--ease-out);
+      }
+
+      @media (min-width: 640px) {
+        .custom-band h2 {
+          margin-bottom: 20px;
+        }
+
+        .custom-lead {
+          font-size: 1.03125rem;
+          line-height: 1.7;
+          margin-bottom: 22px;
+        }
+
+        .custom-closing {
+          font-size: 0.9375rem;
+          line-height: 1.65;
+          padding-top: 18px;
+          margin-bottom: 30px;
+        }
+
+        .custom-list {
+          gap: 14px;
+        }
+
+        .custom-item {
+          padding: 20px 22px;
+          font-size: 0.96875rem;
+          line-height: 1.55;
+          grid-template-columns: 28px minmax(0, 1fr);
+          gap: 14px;
+        }
+      }
+
+      .custom-item:hover {
+        transform: translateY(-2px);
+        background-color: rgba(255, 253, 234, 0.13);
+        border-color: rgba(255, 253, 234, 0.36);
+      }
+
+      .custom-item-num {
+        font-family: var(--font-display);
+        font-weight: 700;
+        color: rgba(255, 253, 234, 0.72);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .info-header {
+        text-align: center;
+        margin-bottom: 28px;
+      }
+
+      .info-header .section-heading {
+        margin-bottom: 0;
+      }
+
+      .info-board {
+        background-color: var(--surface-white);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-md);
+        overflow: hidden;
+      }
+
+      .info-columns {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      @media (min-width: 900px) {
+        .info-header {
+          margin-bottom: 40px;
+        }
+
+        .info-columns {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+
+      .info-col {
+        min-width: 0;
+        padding: 22px 18px;
+        border-bottom: 1px solid var(--border);
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        transition: background-color 0.22s var(--ease-out);
+      }
+
+      .info-col:last-child {
+        border-bottom: 0;
+      }
+
+      @media (min-width: 900px) {
+        .info-col {
+          padding: 36px 32px;
+          gap: 20px;
+          border-bottom: 0;
+          border-right: 1px solid var(--border);
+        }
+
+        .info-col:last-child {
+          border-right: 0;
+        }
+      }
+
+      @media (hover: hover) and (pointer: fine) {
+        .info-col:hover {
+          background-color: var(--surface-cream);
+        }
+      }
+
+      .info-col-head {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .info-col-index {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: var(--olive);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .info-col-head h3 {
+        font-size: 1.15rem;
+        color: var(--olive-ink);
+      }
+
+      .info-foundation {
+        background: linear-gradient(155deg, #6c6c4a 0%, #555539 100%);
+        color: var(--surface-cream);
+        padding: 22px 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      @media (min-width: 900px) {
+        .info-foundation {
+          padding: 28px 36px;
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+          gap: 36px;
+        }
+      }
+
+      .info-foundation-title {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-shrink: 0;
+      }
+
+      .info-foundation-title svg {
+        color: rgba(250, 249, 245, 0.84);
+        flex-shrink: 0;
+      }
+
+      .info-foundation-title h3 {
+        font-size: 1.15rem;
+        color: var(--surface-cream);
+      }
+
+      .info-foundation p {
+        font-size: 0.875rem;
+        line-height: 1.56;
+        color: rgba(250, 249, 245, 0.92);
+        max-width: 62ch;
+      }
+
+      .info-list {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .info-list li {
+        min-width: 0;
+        display: grid;
+        grid-template-columns: 16px minmax(0, 1fr);
+        gap: 10px;
+        align-items: start;
+        font-size: 0.875rem;
+        line-height: 1.54;
+        color: var(--olive-dark);
+      }
+
+      .info-list svg {
+        margin-top: 3px;
+        color: var(--olive);
+        flex-shrink: 0;
+      }
+
+      @media (min-width: 768px) {
+        .info-col-head {
+          gap: 8px;
+          padding-bottom: 16px;
+        }
+
+        .info-col-head h3 {
+          font-size: 1.3125rem;
+        }
+
+        .info-foundation-title {
+          gap: 12px;
+        }
+
+        .info-foundation-title h3 {
+          font-size: 1.25rem;
+        }
+
+        .info-foundation p,
+        .info-list li {
+          font-size: 0.96875rem;
+          line-height: 1.58;
+        }
+
+        .info-list {
+          gap: 12px;
+        }
+
+        .info-list svg {
+          margin-top: 4px;
+        }
+      }
+
+      .timeline-wrap {
+        position: relative;
+        margin-top: 48px;
+      }
+
+      .timeline-track {
+        position: absolute;
+        left: 23px;
+        top: 23px;
+        bottom: 23px;
+        width: 2px;
+        background-color: rgba(108, 108, 74, 0.2);
+        overflow: hidden;
+      }
+
+      .timeline-fill {
+        width: 100%;
+        height: 100%;
+        background-color: var(--olive);
+        transform-origin: top center;
+        transform: scaleY(0);
+        transition: transform 0.35s var(--ease-out);
+      }
+
+      .timeline-grid {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+      }
+
+      .timeline-step {
+        min-width: 0;
+        position: relative;
+        display: grid;
+        grid-template-columns: 48px minmax(0, 1fr);
+        gap: 16px;
+        align-items: start;
+      }
+
+      .step-node {
+        position: relative;
+        z-index: 2;
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background-color: var(--surface-white);
+        border: 1.5px solid var(--border-strong);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-display);
+        font-size: 1.1875rem;
+        font-weight: 700;
+        color: var(--olive-ink);
+        font-variant-numeric: tabular-nums;
+        box-shadow: var(--shadow-sm);
+        transition: background-color 0.28s var(--ease-out), color 0.28s var(--ease-out),
+          border-color 0.28s var(--ease-out), transform 0.28s var(--ease-out);
+      }
+
+      .timeline-step.is-active .step-node {
+        background-color: var(--olive);
+        border-color: var(--olive);
+        color: var(--surface-cream);
+        transform: scale(1.06);
+      }
+
+      .step-card {
+        min-width: 0;
+        padding: 20px 18px;
+        background-color: var(--surface-white);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-sm);
+      }
+
+      @media (min-width: 640px) {
+        .step-card {
+          padding: 22px 24px;
+        }
+      }
+
+      .step-title {
+        font-size: 1.125rem;
+        margin-bottom: 6px;
+      }
+
+      .step-desc {
+        font-size: 0.875rem;
+        color: var(--olive-dark);
+        line-height: 1.56;
+      }
+
+      @media (min-width: 768px) {
+        .step-title {
+          font-size: 1.25rem;
+          margin-bottom: 8px;
+        }
+
+        .step-desc {
+          font-size: 0.96875rem;
+          line-height: 1.6;
+        }
+      }
+
+      @media (min-width: 940px) {
+        .timeline-track {
+          left: 24px;
+          right: calc(25% - 42px);
+          top: 24px;
+          bottom: auto;
+          width: auto;
+          height: 2px;
+        }
+
+        .timeline-fill {
+          transform-origin: left center;
+          transform: scaleX(0);
+        }
+
+        .timeline-grid {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 24px;
+        }
+
+        .timeline-step {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 20px;
+        }
+
+        .step-card {
+          height: 100%;
+        }
+      }
+
+      .faq-layout {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        max-width: 820px;
+        margin-inline: auto;
+      }
+
+      .faq-header {
+        text-align: center;
+        width: 100%;
+      }
+
+      .faq-header .section-heading {
+        margin-bottom: 0;
+      }
+
+      .faq-list {
+        width: 100%;
+        background-color: var(--surface-white);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        padding: 4px 20px;
+        box-shadow: var(--shadow-sm);
+      }
+
+      @media (min-width: 640px) {
+        .faq-list {
+          padding: 8px 32px;
+        }
+      }
+
+      .faq-item {
+        border-bottom: 1px solid var(--border);
+      }
+
+      .faq-item:last-child {
+        border-bottom: 0;
+      }
+
+      .faq-trigger {
+        width: 100%;
+        padding: 16px 2px;
+        background: transparent;
+        border: 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        text-align: left;
+        font-family: var(--font-sans);
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: var(--olive-ink);
+        cursor: pointer;
+        transition: color 0.18s ease;
+      }
+
+      @media (min-width: 768px) {
+        .faq-trigger {
+          padding: 20px 2px;
+          font-size: 1.03125rem;
+        }
+      }
+
+      .faq-trigger span:first-child {
+        min-width: 0;
+        flex: 1;
+      }
+
+      .faq-trigger:hover {
+        color: var(--olive);
+      }
+
+      .faq-icon {
+        position: relative;
+        width: 24px;
+        height: 24px;
+        flex-shrink: 0;
+        transition: transform 0.28s var(--ease-out);
+      }
+
+      .faq-icon::before,
+      .faq-icon::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 14px;
+        height: 1.75px;
+        background-color: var(--olive);
+        border-radius: 2px;
+        transform: translate(-50%, -50%);
+      }
+
+      .faq-icon::after {
+        transform: translate(-50%, -50%) rotate(90deg);
+      }
+
+      .faq-trigger[aria-expanded='true'] .faq-icon {
+        transform: rotate(45deg);
+      }
+
+      .faq-panel {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition: grid-template-rows 0.3s var(--ease-out);
+      }
+
+      .faq-item.is-open .faq-panel {
+        grid-template-rows: 1fr;
+      }
+
+      .faq-panel-inner {
+        overflow: hidden;
+      }
+
+      .faq-answer {
+        padding: 0 2px 18px;
+        font-size: 0.875rem;
+        line-height: 1.62;
+        color: var(--olive-dark);
+        max-width: 64ch;
+      }
+
+      @media (min-width: 768px) {
+        .faq-answer {
+          padding: 0 4px 24px;
+          font-size: 0.96875rem;
+          line-height: 1.68;
+        }
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        align-items: stretch;
+      }
+
+      @media (min-width: 920px) {
+        .contact-grid {
+          grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+          gap: 32px;
+        }
+      }
+
+      .contact-panel {
+        min-width: 0;
+        width: 100%;
+        background: linear-gradient(160deg, #6c6c4a 0%, #555539 100%);
+        color: var(--surface-cream);
+        border: 1px solid rgba(250, 249, 245, 0.18);
+        border-radius: var(--radius-lg);
+        padding: 28px 20px;
+        box-shadow: var(--shadow-featured);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 28px;
+      }
+
+      @media (min-width: 640px) {
+        .contact-panel {
+          padding: 44px 40px;
+          gap: 36px;
+        }
+      }
+
+      .contact-panel .section-heading {
+        color: var(--surface-cream);
+        margin-bottom: 16px;
+      }
+
+      .contact-panel .section-intro {
+        color: rgba(250, 249, 245, 0.88);
+      }
+
+      .direct-contact-card {
+        padding-top: 24px;
+        border-top: 1px solid rgba(250, 249, 245, 0.16);
+      }
+
+      .direct-contact-title {
+        font-family: var(--font-display);
+        font-size: 1.375rem;
+        color: var(--surface-cream);
+        margin-bottom: 14px;
+      }
+
+      .direct-links {
+        display: flex;
+        flex-direction: column;
+        border-top: 1px solid rgba(250, 249, 245, 0.14);
+      }
+
+      .direct-link {
+        min-width: 0;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        min-height: 52px;
+        padding: 14px 4px;
+        border-radius: 0;
+        border-bottom: 1px solid rgba(250, 249, 245, 0.14);
+        font-size: clamp(0.735rem, 3.45vw, 0.96875rem);
+        font-weight: 500;
+        color: var(--surface-cream);
+        text-decoration: none;
+        transition: background-color 0.22s var(--ease-out), border-color 0.22s var(--ease-out),
+          padding-inline 0.22s var(--ease-out);
+      }
+
+      @media (min-width: 480px) {
+        .direct-link {
+          padding: 15px 6px;
+          gap: 12px;
+        }
+      }
+
+      .direct-link-main {
+        min-width: 0;
+        flex: 1;
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        white-space: nowrap;
+      }
+
+      @media (min-width: 480px) {
+        .direct-link-main {
+          gap: 12px;
+        }
+      }
+
+      .direct-link-icon {
+        color: rgba(250, 249, 245, 0.7);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        transition: color 0.2s ease;
+      }
+
+      .direct-link-text {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 5px;
+        white-space: nowrap;
+      }
+
+      .direct-link-label {
+        color: rgba(250, 249, 245, 0.68);
+        font-weight: 400;
+      }
+
+      .direct-link-value {
+        color: var(--surface-cream);
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+
+      .direct-link-arrow {
+        color: rgba(250, 249, 245, 0.62);
+        transition: transform 0.22s var(--ease-out), color 0.2s ease;
+        flex-shrink: 0;
+      }
+
+      .direct-link:hover,
+      .direct-link:focus-visible {
+        background-color: rgba(255, 255, 255, 0.06);
+        border-bottom-color: rgba(250, 249, 245, 0.36);
+        padding-inline: 10px;
+      }
+
+      .direct-link:hover .direct-link-icon,
+      .direct-link:focus-visible .direct-link-icon {
+        color: var(--surface-cream);
+      }
+
+      .direct-link:hover .direct-link-arrow,
+      .direct-link:focus-visible .direct-link-arrow {
+        color: var(--surface-cream);
+        transform: translate3d(2px, -2px, 0);
+      }
+
+      .form-card {
+        min-width: 0;
+        width: 100%;
+        background-color: var(--surface-white);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        padding: 28px 20px;
+        box-shadow: var(--shadow-md);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      @media (min-width: 640px) {
+        .form-card {
+          padding: 44px 40px;
+        }
+      }
+
+      .form-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+      }
+
+      .form-grid-2 {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+      }
+
+      @media (min-width: 600px) {
+        .form-grid-2 {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 18px;
+        }
+      }
+
+      .field {
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .field label {
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--olive-ink);
+      }
+
+      .field input,
+      .field select,
+      .field textarea {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        min-height: 48px;
+        padding: 12px 14px;
+        font-family: var(--font-sans);
+        font-size: 1rem;
+        color: var(--olive-ink);
+        background-color: var(--bg);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+      }
+
+      .field select {
+        -webkit-appearance: none;
+        appearance: none;
+        padding-right: 42px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236c6c4a' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 14px center;
+        background-size: 16px;
+        cursor: pointer;
+      }
+
+      .field textarea {
+        min-height: 112px;
+        resize: vertical;
+      }
+
+      .field input:focus,
+      .field select:focus,
+      .field textarea:focus {
+        outline: none;
+        background-color: #ffffff;
+        border-color: var(--olive);
+        box-shadow: 0 0 0 3px rgba(108, 108, 74, 0.16);
+      }
+
+      .field input[aria-invalid='true'],
+      .field select[aria-invalid='true'],
+      .field textarea[aria-invalid='true'] {
+        border-color: #9e2a2b;
+      }
+
+      .conditional-field {
+        display: grid;
+        grid-template-rows: 0fr;
+        opacity: 0;
+        margin-top: -18px;
+        pointer-events: none;
+        transition: grid-template-rows 0.32s var(--ease-out), opacity 0.26s var(--ease-out),
+          margin-top 0.32s var(--ease-out);
+      }
+
+      .conditional-field.is-visible {
+        grid-template-rows: 1fr;
+        opacity: 1;
+        margin-top: 0;
+        pointer-events: auto;
+      }
+
+      .conditional-field-inner {
+        overflow: hidden;
+      }
+
+      .form-feedback {
+        padding: 14px 16px;
+        border-radius: var(--radius-sm);
+        font-size: 0.9375rem;
+        line-height: 1.5;
+        display: none;
+      }
+
+      .form-feedback.is-error {
+        display: block;
+        background-color: #fdf2f2;
+        border: 1px solid #d48c8c;
+        color: #7c1f20;
+      }
+
+      .form-feedback.is-success {
+        display: block;
+        background-color: var(--bg);
+        border: 1px solid var(--olive);
+        color: var(--olive-ink);
+      }
+
+      .form-feedback a {
+        font-weight: 600;
+        color: var(--olive);
+        text-decoration: underline;
+      }
+
+      .form-submit {
+        width: 100%;
+      }
+
+      .site-footer {
+        padding-block: 40px;
+        background-color: var(--olive-ink);
+        color: var(--surface-cream);
+        text-align: center;
+      }
+
+      .footer-text {
+        font-size: 0.875rem;
+        color: rgba(255, 253, 234, 0.86);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+
+        .reveal {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body id="topo">
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a href="#topo" class="brand-mark">A.R.</a>
+
+        <nav class="nav-desktop" aria-label="Navegação principal">
+          <a href="#quem-sou-eu" class="nav-link">Quem sou eu</a>
+          <a href="#programas" class="nav-link">Programas</a>
+          <a href="#como-comecamos" class="nav-link">Como começamos</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#fale-comigo" class="header-cta">Fale comigo</a>
+          <button
+            type="button"
+            class="mobile-toggle"
+            id="mobileToggle"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+            aria-label="Abrir menu de navegação"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile" aria-hidden="true">
+      <a href="#quem-sou-eu">Quem sou eu</a>
+      <a href="#programas">Programas</a>
+      <a href="#como-comecamos">Como começamos</a>
+      <a href="#fale-comigo">Fale comigo</a>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="hero-bg">
+          <img
+            src="/src/assets/images/hero_editorial_banner_1796167855189.jpg"
+            alt="Escritório executivo iluminado por luz natural com mesa de travertino, notebook e ramos de oliveira"
+            class="hero-bg-img"
+            fetchpriority="high"
+            decoding="async"
+            referrerpolicy="no-referrer"
+            onerror="this.parentElement.classList.add('is-fallback')"
+          />
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-brand-lockup">
+              <div class="hero-brand-name">A.R.</div>
+              <p class="hero-brand-sub">Organização administrativa, financeira e operacional</p>
+            </div>
+
+            <h1 class="hero-title">Sua rotina em ordem, sem ampliar a equipe.</h1>
+
+            <p class="hero-lead">
+              Suporte remoto mensal para empresas e profissionais: organização administrativa, financeira e operacional, com entregas definidas e relatório ao final de cada mês.
+            </p>
+
+            <div class="hero-actions">
+              <a
+                href="https://wa.me/5548991224641?text=Ol%C3%A1%2C%20Manh%C3%A3!%20Gostaria%20de%20agendar%20uma%20conversa%20de%2015%20minutos%20sobre%20os%20Programas%20da%20A.R."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-cream"
+              >
+                Agendar conversa de 15 minutos
+              </a>
+              <a href="#programas" class="btn btn-glass-light">Ver os Programas</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="quem-sou-eu" class="section-pad">
+        <div class="container about-grid">
+          <div class="about-visual-col reveal reveal-left">
+            <div class="about-photo-frame">
+              <img
+                src="/src/assets/images/about_organized_routine_1796167757812.jpg"
+                alt="Pastas organizacionais em linho verde oliva e creme sobre mesa iluminada"
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="no-referrer"
+                onerror="this.parentElement.classList.add('is-fallback')"
+              />
+            </div>
+            <div class="about-tools-strip">
+              <p class="about-tools-label">Ferramentas com que trabalho:</p>
+              <p class="about-tools-list">
+                <span>ERP</span>
+                <span class="tools-sep" aria-hidden="true">·</span>
+                <span>CRM</span>
+                <span class="tools-sep" aria-hidden="true">·</span>
+                <span>Trello</span>
+                <span class="tools-sep" aria-hidden="true">·</span>
+                <span>ClickUp</span>
+                <span class="tools-sep" aria-hidden="true">·</span>
+                <span>Excel</span>
+                <span class="tools-sep" aria-hidden="true">·</span>
+                <span>Google Sheets</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="about-prose-col reveal reveal-right" style="--reveal-delay: 90ms">
+            <h2 class="section-heading">Quem sou eu</h2>
+            <div class="about-prose">
+              <p>
+                Meu nome é Manhã Gomes, assistente remota. Ajudo empresas e profissionais a manter a rotina administrativa, financeira e operacional em dia.
+              </p>
+              <p>
+                São mais de 10 anos de experiência em controles financeiros, boletos e cobranças, orçamentos e propostas, cadastro de pedidos, organização de documentos e contratos, acompanhamento de fornecedores e estoque e atendimento a clientes, em segmentos como provedor de internet, incorporadora, agência digital e restaurante industrial.
+              </p>
+              <p>
+                Meu trabalho é organizado em Programas mensais com entregas definidas. Você sabe o que vai receber, quando vai receber e quanto vai pagar, e cada Programa pode ser adaptado à realidade do seu negócio.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad section-band">
+        <div class="container">
+          <div class="reveal">
+            <h2 class="section-heading">Para quem é</h2>
+            <p class="section-intro">
+              O serviço é para quem precisa de uma rotina organizada, mas não quer ou não precisa de um funcionário fixo.
+            </p>
+          </div>
+
+          <div class="audience-grid">
+            <article class="glow-card audience-card reveal reveal-left">
+              <div class="audience-header">
+                <span class="audience-num">01</span>
+              </div>
+              <p class="audience-text">
+                <strong>Profissionais autônomos e prestadores de serviço:</strong> orçamentos, cadastros e cobranças em dia, para você focar no atendimento aos seus clientes.
+              </p>
+            </article>
+
+            <article class="glow-card audience-card reveal reveal-right" style="--reveal-delay: 80ms">
+              <div class="audience-header">
+                <span class="audience-num">02</span>
+              </div>
+              <p class="audience-text">
+                <strong>Pequenas empresas e lojas online:</strong> pedidos, fornecedores, cotações e estoque acompanhados, com relatório mensal.
+              </p>
+            </article>
+
+            <article class="glow-card audience-card reveal reveal-left" style="--reveal-delay: 140ms">
+              <div class="audience-header">
+                <span class="audience-num">03</span>
+              </div>
+              <p class="audience-text">
+                <strong>Empresas com boletos e cobranças recorrentes:</strong> emissão de boletos, acompanhamento de cobranças e controle de inadimplência.
+              </p>
+            </article>
+
+            <article class="glow-card audience-card reveal reveal-right" style="--reveal-delay: 200ms">
+              <div class="audience-header">
+                <span class="audience-num">04</span>
+              </div>
+              <p class="audience-text">
+                <strong>Empresas com carteira de clientes:</strong> cadastros atualizados no CRM e retorno organizado das pendências.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="programas" class="section-pad">
+        <div class="container">
+          <div class="programs-header reveal">
+            <h2 class="section-heading">Programas mensais</h2>
+            <p class="section-intro">
+              Contratação como prestação de serviços PJ, por entregas e não por hora trabalhada. Os volumes valem para cada mês.
+            </p>
+            <p class="programs-note">
+              Não sabe qual escolher? Conte-me sobre a sua rotina na conversa de 15 minutos e eu indico o Programa mais adequado.
+            </p>
+          </div>
+
+          <div class="programs-grid" id="programsGrid">
+            <article class="glow-card program-card reveal reveal-left">
+              <div class="program-card-summary">
+                <div class="program-eyebrow">
+                  <span>01</span>
+                </div>
+                <h3 class="program-title">Essencial Administrativo</h3>
+                <p class="program-for">
+                  <strong>Para quem é:</strong> profissionais e pequenas empresas com documentos, cadastros e orçamentos acumulando e pouco tempo para organizar.
+                </p>
+                <button
+                  type="button"
+                  class="program-toggle"
+                  aria-expanded="false"
+                  aria-controls="program-details-1"
+                >
+                  <span class="program-toggle-label">Ver entregas e detalhes</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+                </button>
+              </div>
+
+              <div class="program-details" id="program-details-1">
+                <div class="program-details-inner">
+                  <div class="program-details-body">
+                    <ul class="program-list">
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 30 arquivos organizados digitalmente</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 30 cadastros atualizados</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 15 orçamentos elaborados</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 20 pedidos cadastrados</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 3 planilhas ou controles administrativos atualizados</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>1 relatório mensal com resumo das entregas e pendências</span>
+                      </li>
+                    </ul>
+
+                    <div class="program-meta-block">
+                      <p class="program-how">
+                        <strong>Como funciona:</strong> demandas em fila de execução, atualizadas semanalmente. Relatório entregue no fim do mês.
+                      </p>
+                      <p class="program-not">
+                        <strong>Não inclui:</strong> atendimento telefônico em tempo real, gestão financeira, criação de documentos jurídicos ou elaboração de contratos do zero.
+                      </p>
+                    </div>
+
+                    <button
+                      type="button"
+                      class="program-select-cta"
+                      data-select-program="Essencial Administrativo"
+                    >
+                      Escolher Essencial Administrativo
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="glow-card program-card is-featured reveal" style="--reveal-delay: 100ms">
+              <div class="program-card-summary">
+                <div class="program-eyebrow">
+                  <span>02</span>
+                  <span>Mais procurado</span>
+                </div>
+                <h3 class="program-title">Gestão ADM e Financeira</h3>
+                <p class="program-for">
+                  <strong>Para quem é:</strong> empresas que querem mais controle sobre o que entra e o que sai, com cobranças acompanhadas e menos pendências esquecidas.
+                </p>
+                <button
+                  type="button"
+                  class="program-toggle"
+                  aria-expanded="false"
+                  aria-controls="program-details-2"
+                >
+                  <span class="program-toggle-label">Ver entregas e detalhes</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+                </button>
+              </div>
+
+              <div class="program-details" id="program-details-2">
+                <div class="program-details-inner">
+                  <div class="program-details-body">
+                    <ul class="program-list">
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 60 lançamentos de contas a pagar e a receber</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 30 boletos emitidos e enviados, com os dados e autorizações fornecidos por você</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 30 cobranças acompanhadas</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 2 conferências mensais de contas a pagar e a receber, com registro de divergências e pendências</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>1 controle de inadimplência atualizado</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>1 relatório financeiro operacional com a posição de pagamentos, recebimentos e pendências</span>
+                      </li>
+                    </ul>
+
+                    <div class="program-meta-block">
+                      <p class="program-how">
+                        <strong>Como funciona:</strong> lançamentos e controles atualizados semanalmente. Cobranças seguem uma agenda definida com você. Relatório entregue mensalmente.
+                      </p>
+                      <p class="program-not">
+                        <strong>Não inclui:</strong> escrituração contábil, cálculo de impostos, elaboração de balanços, autorização ou execução de pagamentos, movimentação bancária ou consultoria financeira.
+                      </p>
+                    </div>
+
+                    <button
+                      type="button"
+                      class="program-select-cta"
+                      data-select-program="Gestão ADM e Financeira"
+                    >
+                      Escolher Gestão ADM e Financeira
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="glow-card program-card reveal reveal-right" style="--reveal-delay: 200ms">
+              <div class="program-card-summary">
+                <div class="program-eyebrow">
+                  <span>03</span>
+                </div>
+                <h3 class="program-title">Gestão Operacional</h3>
+                <p class="program-for">
+                  <strong>Para quem é:</strong> negócios com pedidos, fornecedores e tarefas espalhados, que precisam de uma rotina operacional visível e acompanhada.
+                </p>
+                <button
+                  type="button"
+                  class="program-toggle"
+                  aria-expanded="false"
+                  aria-controls="program-details-3"
+                >
+                  <span class="program-toggle-label">Ver entregas e detalhes</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+                </button>
+              </div>
+
+              <div class="program-details" id="program-details-3">
+                <div class="program-details-inner">
+                  <div class="program-details-body">
+                    <ul class="program-list">
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 40 tarefas organizadas no Trello ou ClickUp ou outro</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 30 pedidos acompanhados</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 40 movimentações de estoque registradas ou atualizadas, com base nas informações que você fornece</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 15 cotações organizadas</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 15 cadastros de fornecedores</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>Até 2 fluxos de atividades documentados</span>
+                      </li>
+                      <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                        <span>1 relatório operacional mensal com a posição das demandas e atividades</span>
+                      </li>
+                    </ul>
+
+                    <div class="program-meta-block">
+                      <p class="program-how">
+                        <strong>Como funciona:</strong> atualizações semanais, com acompanhamento de pedidos e tarefas conforme as informações recebidas. Relatório entregue mensalmente.
+                      </p>
+                      <p class="program-not">
+                        <strong>Não inclui:</strong> gestão presencial de estoque, compras em nome da empresa, negociação comercial ativa, implantação complexa de sistemas ou gestão de equipes.
+                      </p>
+                    </div>
+
+                    <button
+                      type="button"
+                      class="program-select-cta"
+                      data-select-program="Gestão Operacional"
+                    >
+                      Escolher Gestão Operacional
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad custom-band">
+        <div class="container custom-grid">
+          <div class="reveal reveal-left">
+            <h2>
+              <span>Cada empresa tem uma rotina diferente.</span>
+              <span>Seu Programa também pode ser.</span>
+            </h2>
+            <p class="custom-lead">
+              Qualquer serviço pode ser personalizado de acordo com a necessidade da sua empresa. Podemos ajustar volumes, combinar itens de Programas diferentes ou incluir atividades que não aparecem nos três modelos acima, desde que possam ser executadas remotamente.
+            </p>
+            <p class="custom-closing">
+              Conversamos sobre a sua rotina, alinhamos escopo e valor, e você aprova antes de qualquer início. Nada é cobrado fora do combinado.
+            </p>
+            <a
+              href="https://wa.me/5548991224641?text=Ol%C3%A1%2C%20Manh%C3%A3!%20Gostaria%20de%20pedir%20um%20Programa%20sob%20medida%20para%20a%20minha%20empresa."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-cream"
+            >
+              Pedir um Programa sob medida
+            </a>
+          </div>
+
+          <ul class="custom-list">
+            <li class="custom-item reveal reveal-right">
+              <span class="custom-item-num">01</span>
+              <span>Acompanhamento de clientes por WhatsApp e e-mail: boas-vindas, follow-up e retorno de pendências</span>
+            </li>
+            <li class="custom-item reveal reveal-right" style="--reveal-delay: 70ms">
+              <span class="custom-item-num">02</span>
+              <span>Rotina de cobrança com agenda e mensagens padronizadas</span>
+            </li>
+            <li class="custom-item reveal reveal-right" style="--reveal-delay: 140ms">
+              <span class="custom-item-num">03</span>
+              <span>Cadastro e atualização de clientes e negociações no CRM ou ERP</span>
+            </li>
+            <li class="custom-item reveal reveal-right" style="--reveal-delay: 210ms">
+              <span class="custom-item-num">04</span>
+              <span>Documentação de processos, roteiros de atendimento e base de conhecimento</span>
+            </li>
+            <li class="custom-item reveal reveal-right" style="--reveal-delay: 280ms">
+              <span class="custom-item-num">05</span>
+              <span>Relatórios de acompanhamento de metas e indicadores</span>
+            </li>
+            <li class="custom-item reveal reveal-right" style="--reveal-delay: 350ms">
+              <span class="custom-item-num">06</span>
+              <span>Organização de planilhas e controles já existentes na sua empresa</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section-pad">
+        <div class="container">
+          <div class="info-header reveal">
+            <h2 class="section-heading">Informações importantes</h2>
+          </div>
+
+          <div class="info-board reveal" style="--reveal-delay: 80ms">
+            <div class="info-columns">
+              <article class="info-col">
+                <div class="info-col-head">
+                  <span class="info-col-index">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                    <span>01</span>
+                  </span>
+                  <h3>Contratação</h3>
+                </div>
+                <ul class="info-list">
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Prestação de serviços PJ, com escopo e entregáveis definidos</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Programas mensais, com pagamento antecipado conforme a proposta ou contrato</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Comunicação por WhatsApp e e-mail, em canais combinados</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Cancelamento mediante aviso com 15 dias de antecedência</span>
+                  </li>
+                </ul>
+              </article>
+
+              <article class="info-col">
+                <div class="info-col-head">
+                  <span class="info-col-index">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <span>02</span>
+                  </span>
+                  <h3>Execução e prazos</h3>
+                </div>
+                <ul class="info-list">
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Trabalho remoto e assíncrono, com demandas organizadas em fila</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Prazos definidos de acordo com o programa</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Relatórios e controles em formato digital</span>
+                  </li>
+                </ul>
+              </article>
+
+              <article class="info-col">
+                <div class="info-col-head">
+                  <span class="info-col-index">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 8h14"/><path d="M5 8l-2 7h4l-2-7z"/><path d="M19 8l-2 7h4l-2-7z"/></svg>
+                    <span>03</span>
+                  </span>
+                  <h3>Limites e extras</h3>
+                </div>
+                <ul class="info-list">
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Os volumes são mensais e não acumulam para o mês seguinte</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Demandas além do combinado ou fora do escopo são orçadas separadamente, com sua aprovação prévia</span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+
+            <div class="info-foundation">
+              <div class="info-foundation-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/><polyline points="12 11 12 17"/><polyline points="9 14 12 11 15 14"/></svg>
+                <h3>O que preciso de você</h3>
+              </div>
+              <p>
+                Documentos, dados, acessos e aprovações no prazo combinado, para que as entregas aconteçam sem atrasos
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="como-comecamos" class="section-pad section-band">
+        <div class="container">
+          <div class="reveal">
+            <h2 class="section-heading">Como começamos</h2>
+          </div>
+
+          <div class="timeline-wrap" id="timelineWrap">
+            <div class="timeline-track" aria-hidden="true">
+              <div class="timeline-fill" id="timelineFill"></div>
+            </div>
+
+            <div class="timeline-grid">
+              <article class="timeline-step is-active reveal" data-step="1">
+                <div class="step-node">1</div>
+                <div class="step-card">
+                  <h3 class="step-title">1. Conversa</h3>
+                  <p class="step-desc">Entendo a sua rotina e a sua necessidade.</p>
+                </div>
+              </article>
+
+              <article class="timeline-step reveal" data-step="2" style="--reveal-delay: 80ms">
+                <div class="step-node">2</div>
+                <div class="step-card">
+                  <h3 class="step-title">2. Escolha e proposta</h3>
+                  <p class="step-desc">Definimos o Programa ideal ou o ajuste sob medida.</p>
+                </div>
+              </article>
+
+              <article class="timeline-step reveal" data-step="3" style="--reveal-delay: 160ms">
+                <div class="step-node">3</div>
+                <div class="step-card">
+                  <h3 class="step-title">3. Alinhamento</h3>
+                  <p class="step-desc">Combinamos processos, acessos, formato dos controles, calendário de entregas e responsáveis.</p>
+                </div>
+              </article>
+
+              <article class="timeline-step reveal" data-step="4" style="--reveal-delay: 240ms">
+                <div class="step-node">4</div>
+                <div class="step-card">
+                  <h3 class="step-title">4. Início</h3>
+                  <p class="step-desc">O trabalho começa após a formalização da contratação e o recebimento dos materiais necessários.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad">
+        <div class="container faq-layout">
+          <div class="faq-header reveal">
+            <h2 class="section-heading">Perguntas frequentes</h2>
+          </div>
+
+          <div class="faq-list reveal" style="--reveal-delay: 90ms" id="faqList">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1">
+                <span>Preciso dar acesso ao meu banco?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+                <div class="faq-panel-inner">
+                  <p class="faq-answer">
+                    Não. O serviço não inclui movimentação bancária nem execução de pagamentos. Emito boletos e acompanho cobranças com os dados e as autorizações que você fornece.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+                <span>Como é o relatório mensal?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2">
+                <div class="faq-panel-inner">
+                  <p class="faq-answer">
+                    É entregue em formato digital e traz o resumo das entregas do mês, a posição das atividades e as pendências, conforme o Programa escolhido.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+                <span>E se eu precisar de mais do que o Programa inclui?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3">
+                <div class="faq-panel-inner">
+                  <p class="faq-answer">
+                    Demandas além do combinado são orçadas separadamente, com a sua aprovação prévia. Também é possível personalizar o Programa desde o início.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+                <span>Posso combinar itens de Programas diferentes?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4">
+                <div class="faq-panel-inner">
+                  <p class="faq-answer">
+                    Sim. Qualquer serviço pode ser personalizado de acordo com a necessidade da sua empresa. Conversamos, alinhamos o escopo e o valor, e você aprova antes de começar.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
+                <span>Vocês atendem por telefone?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-5" role="region" aria-labelledby="faq-btn-5">
+                <div class="faq-panel-inner">
+                  <p class="faq-answer">
+                    O trabalho é remoto e prioritariamente assíncrono, por WhatsApp e e-mail, em canais combinados. Atendimento telefônico em tempo real não está incluso.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-6" id="faq-btn-6">
+                <span>Como funciona o pagamento?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-6" role="region" aria-labelledby="faq-btn-6">
+                <div class="faq-panel-inner">
+                  <p class="faq-answer">
+                    Os Programas são mensais, com pagamento antecipado, conforme a condição estabelecida na proposta ou no contrato.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-7" id="faq-btn-7">
+                <span>Posso cancelar?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-7" role="region" aria-labelledby="faq-btn-7">
+                <div class="faq-panel-inner">
+                  <p class="faq-answer">
+                    Sim. Basta avisar com 15 dias de antecedência.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="fale-comigo" class="section-pad section-band">
+        <div class="container contact-grid">
+          <div class="contact-panel reveal reveal-left">
+            <div>
+              <h2 class="section-heading">Vamos conversar por 15 minutos?</h2>
+              <p class="section-intro">
+                Conte-me como é a sua rotina e eu indico o melhor caminho. Preencha os campos abaixo e a sua mensagem abre pronta no meu WhatsApp.
+              </p>
+            </div>
+
+            <div class="direct-contact-card">
+              <h3 class="direct-contact-title">Contato</h3>
+              <div class="direct-links">
+                <a
+                  href="https://wa.me/5548991224641?text=Ol%C3%A1%2C%20Manh%C3%A3!%20Vim%20pelo%20site%20da%20A.R.%20e%20gostaria%20de%20conversar."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="direct-link"
+                >
+                  <span class="direct-link-main">
+                    <span class="direct-link-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </span>
+                    <span class="direct-link-text">
+                      <span class="direct-link-label">WhatsApp:</span>
+                      <span class="direct-link-value">(48) 99122-4641</span>
+                    </span>
+                  </span>
+                  <svg class="direct-link-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </a>
+                <a href="mailto:eumanhagomes@gmail.com" class="direct-link">
+                  <span class="direct-link-main">
+                    <span class="direct-link-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    </span>
+                    <span class="direct-link-text">
+                      <span class="direct-link-label">E-mail:</span>
+                      <span class="direct-link-value">eumanhagomes@gmail.com</span>
+                    </span>
+                  </span>
+                  <svg class="direct-link-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card reveal reveal-right" style="--reveal-delay: 90ms">
+            <form id="whatsappForm" novalidate>
+              <div class="form-grid">
+                <div class="form-grid-2">
+                  <div class="field">
+                    <label for="nome">Seu nome</label>
+                    <input
+                      type="text"
+                      id="nome"
+                      name="nome"
+                      autocomplete="name"
+                      required
+                    />
+                  </div>
+
+                  <div class="field">
+                    <label for="empresa">Empresa ou atividade</label>
+                    <input
+                      type="text"
+                      id="empresa"
+                      name="empresa"
+                      autocomplete="organization"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="dor">O que mais pesa na sua rotina hoje?</label>
+                  <select id="dor" name="dor" required>
+                    <option value="Documentos e cadastros desorganizados">Documentos e cadastros desorganizados</option>
+                    <option value="Cobranças e boletos">Cobranças e boletos</option>
+                    <option value="Pedidos, fornecedores e estoque">Pedidos, fornecedores e estoque</option>
+                    <option value="Controles e planilhas">Controles e planilhas</option>
+                    <option value="Outro">Outro</option>
+                  </select>
+                </div>
+
+                <div class="conditional-field" id="dorOutroWrap" aria-hidden="true">
+                  <div class="conditional-field-inner">
+                    <div class="field">
+                      <label for="dorOutro">Descreva o que mais pesa na sua rotina</label>
+                      <input
+                        type="text"
+                        id="dorOutro"
+                        name="dorOutro"
+                        disabled
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="programa">Programa de interesse</label>
+                  <select id="programa" name="programa" required>
+                    <option value="Ainda não sei">Ainda não sei</option>
+                    <option value="Essencial Administrativo">Essencial Administrativo</option>
+                    <option value="Gestão ADM e Financeira">Gestão ADM e Financeira</option>
+                    <option value="Gestão Operacional">Gestão Operacional</option>
+                    <option value="Programa sob medida">Programa sob medida</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="mensagem">Mensagem (opcional)</label>
+                  <textarea
+                    id="mensagem"
+                    name="mensagem"
+                  ></textarea>
+                </div>
+
+                <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+
+                <button type="submit" class="btn btn-primary form-submit">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  <span>Enviar pelo WhatsApp</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p class="footer-text">
+          A.R. · Organização administrativa, financeira e operacional · Atendimento 100% remoto
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      (() => {
+        'use strict';
+
+        const prefersReducedMotion =
+          window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
+        const canHoverFine =
+          window.matchMedia?.('(hover: hover) and (pointer: fine)').matches ?? false;
+
+        const header = document.getElementById('siteHeader');
+        const mobileToggle = document.getElementById('mobileToggle');
+        const mobileDrawer = document.getElementById('mobileDrawer');
+        const timelineWrap = document.getElementById('timelineWrap');
+        const timelineFill = document.getElementById('timelineFill');
+        const timelineSteps = document.querySelectorAll('.timeline-step');
+        const navLinks = document.querySelectorAll('.nav-desktop .nav-link');
+
+        const spySections = Array.from(navLinks)
+          .map((link) => {
+            const href = link.getAttribute('href');
+            const target = href?.startsWith('#') ? document.querySelector(href) : null;
+            return target ? { target, link } : null;
+          })
+          .filter(Boolean);
+
+        const closeDrawer = () => {
+          if (!mobileDrawer || !mobileToggle) return;
+          mobileDrawer.classList.remove('is-open');
+          mobileDrawer.setAttribute('aria-hidden', 'true');
+          mobileToggle.setAttribute('aria-expanded', 'false');
+        };
+
+        const scrollToTarget = (target, isTop = false) => {
+          const headerHeight = header ? header.offsetHeight : 72;
+          const top = isTop
+            ? 0
+            : target.getBoundingClientRect().top + window.scrollY - headerHeight - 8;
+
+          window.scrollTo({
+            top: Math.max(0, top),
+            behavior: prefersReducedMotion ? 'auto' : 'smooth',
+          });
+        };
+
+        const updateHeaderState = () => {
+          header?.classList.toggle('is-scrolled', window.scrollY > 12);
+        };
+
+        const updateScrollSpy = () => {
+          if (!spySections.length) return;
+          const scrollPos = window.scrollY + (header ? header.offsetHeight : 72) + 120;
+          let activeLink = null;
+
+          for (const item of spySections) {
+            const top = item.target.offsetTop;
+            if (scrollPos >= top && scrollPos < top + item.target.offsetHeight) {
+              activeLink = item.link;
+              break;
+            }
+          }
+
+          navLinks.forEach((link) => link.classList.toggle('is-active', link === activeLink));
+        };
+
+        const updateTimeline = () => {
+          if (!timelineWrap || !timelineFill || !timelineSteps.length) return;
+          const rect = timelineWrap.getBoundingClientRect();
+          const vh = window.innerHeight || 800;
+          const start = vh * 0.85;
+          const end = vh * 0.35;
+          const raw = (start - rect.top) / (start - end + rect.height * 0.35);
+          const progress = Math.max(0.15, Math.min(1, raw));
+          const isDesktop = window.innerWidth >= 940;
+
+          timelineFill.style.transform = isDesktop
+            ? `scaleX(${progress.toFixed(3)})`
+            : `scaleY(${progress.toFixed(3)})`;
+
+          const activeCount = Math.max(1, Math.min(4, Math.ceil(progress * 4)));
+          timelineSteps.forEach((step, index) => {
+            step.classList.toggle('is-active', index < activeCount);
+          });
+        };
+
+        let scrollRaf = null;
+        const syncOnFrame = () => {
+          scrollRaf = null;
+          updateHeaderState();
+          updateScrollSpy();
+          updateTimeline();
+        };
+
+        const requestSync = () => {
+          if (!scrollRaf) {
+            scrollRaf = requestAnimationFrame(syncOnFrame);
+          }
+        };
+
+        window.addEventListener('scroll', requestSync, { passive: true });
+        window.addEventListener('resize', requestSync, { passive: true });
+        syncOnFrame();
+
+        if (mobileToggle && mobileDrawer) {
+          mobileToggle.addEventListener('click', (event) => {
+            event.stopPropagation();
+            const isOpen = mobileDrawer.classList.toggle('is-open');
+            mobileDrawer.setAttribute('aria-hidden', String(!isOpen));
+            mobileToggle.setAttribute('aria-expanded', String(isOpen));
+          });
+
+          mobileDrawer.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', closeDrawer);
+          });
+
+          document.addEventListener('click', (event) => {
+            if (
+              mobileDrawer.classList.contains('is-open') &&
+              !mobileDrawer.contains(event.target) &&
+              !mobileToggle.contains(event.target)
+            ) {
+              closeDrawer();
+            }
+          });
+
+          document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') closeDrawer();
+          });
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener('click', (event) => {
+            const targetId = anchor.getAttribute('href');
+            if (!targetId || targetId === '#') return;
+            const target = document.querySelector(targetId);
+            if (!target) return;
+
+            event.preventDefault();
+            closeDrawer();
+            scrollToTarget(target, targetId === '#topo');
+          });
+        });
+
+        const revealNodes = document.querySelectorAll('.reveal');
+        const settleNode = (node) => {
+          node.classList.add('is-visible');
+          setTimeout(() => node.classList.add('is-settled'), 950);
+        };
+
+        if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+          const revealObserver = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  settleNode(entry.target);
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: '0px 0px -36px 0px' }
+          );
+
+          revealNodes.forEach((node) => {
+            if (node.getBoundingClientRect().top < window.innerHeight * 0.92) {
+              settleNode(node);
+            } else {
+              revealObserver.observe(node);
+            }
+          });
+        } else {
+          revealNodes.forEach((node) => node.classList.add('is-visible', 'is-settled'));
+        }
+
+        if (canHoverFine && !prefersReducedMotion) {
+          document.querySelectorAll('.glow-card').forEach((card) => {
+            let rafId = null;
+            card.addEventListener('pointermove', (event) => {
+              if (rafId) cancelAnimationFrame(rafId);
+              rafId = requestAnimationFrame(() => {
+                const rect = card.getBoundingClientRect();
+                card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
+                card.style.setProperty('--my', `${event.clientY - rect.top}px`);
+              });
+            });
+          });
+        }
+
+        document.querySelectorAll('.program-toggle').forEach((toggle) => {
+          toggle.addEventListener('click', () => {
+            const card = toggle.closest('.program-card');
+            if (!card) return;
+            const willExpand = !card.classList.contains('is-expanded');
+
+            document.querySelectorAll('.program-card.is-expanded').forEach((openCard) => {
+              if (openCard !== card) {
+                openCard.classList.remove('is-expanded');
+                openCard.querySelector('.program-toggle')?.setAttribute('aria-expanded', 'false');
+                const openLabel = openCard.querySelector('.program-toggle-label');
+                if (openLabel) openLabel.textContent = 'Ver entregas e detalhes';
+              }
+            });
+
+            card.classList.toggle('is-expanded', willExpand);
+            toggle.setAttribute('aria-expanded', String(willExpand));
+            const label = toggle.querySelector('.program-toggle-label');
+            if (label) {
+              label.textContent = willExpand ? 'Ocultar detalhes' : 'Ver entregas e detalhes';
+            }
+          });
+        });
+
+        document.querySelectorAll('[data-select-program]').forEach((button) => {
+          button.addEventListener('click', () => {
+            const programName = button.getAttribute('data-select-program');
+            const programaSelect = document.getElementById('programa');
+            const nomeInput = document.getElementById('nome');
+            const contactSection = document.getElementById('fale-comigo');
+
+            if (programaSelect && programName) {
+              programaSelect.value = programName;
+            }
+            if (contactSection) {
+              scrollToTarget(contactSection);
+            }
+            if (nomeInput) {
+              setTimeout(() => nomeInput.focus({ preventScroll: true }), prefersReducedMotion ? 10 : 450);
+            }
+          });
+        });
+
+        document.querySelectorAll('.faq-trigger').forEach((trigger) => {
+          trigger.addEventListener('click', () => {
+            const item = trigger.closest('.faq-item');
+            if (!item) return;
+            const willOpen = !item.classList.contains('is-open');
+
+            document.querySelectorAll('.faq-item.is-open').forEach((openItem) => {
+              if (openItem !== item) {
+                openItem.classList.remove('is-open');
+                openItem.querySelector('.faq-trigger')?.setAttribute('aria-expanded', 'false');
+              }
+            });
+
+            item.classList.toggle('is-open', willOpen);
+            trigger.setAttribute('aria-expanded', String(willOpen));
+          });
+        });
+
+        const form = document.getElementById('whatsappForm');
+        const feedback = document.getElementById('formFeedback');
+        const dorField = document.getElementById('dor');
+        const dorOutroWrap = document.getElementById('dorOutroWrap');
+        const dorOutroField = document.getElementById('dorOutro');
+
+        const clearFormError = () => {
+          if (feedback?.classList.contains('is-error')) {
+            feedback.className = 'form-feedback';
+            feedback.textContent = '';
+          }
+        };
+
+        const syncDorOutro = (shouldFocus) => {
+          if (!dorField || !dorOutroWrap || !dorOutroField) return;
+          const isOutro = dorField.value === 'Outro';
+          dorOutroWrap.classList.toggle('is-visible', isOutro);
+          dorOutroWrap.setAttribute('aria-hidden', String(!isOutro));
+          dorOutroField.disabled = !isOutro;
+          dorOutroField.required = isOutro;
+
+          if (!isOutro) {
+            dorOutroField.setAttribute('aria-invalid', 'false');
+          } else if (shouldFocus) {
+            setTimeout(() => dorOutroField.focus({ preventScroll: true }), 120);
+          }
+        };
+
+        if (dorField) {
+          dorField.addEventListener('change', () => {
+            syncDorOutro(true);
+            clearFormError();
+          });
+          syncDorOutro(false);
+        }
+
+        if (form && feedback) {
+          ['nome', 'empresa', 'dorOutro'].forEach((id) => {
+            const inputEl = document.getElementById(id);
+            inputEl?.addEventListener('input', () => {
+              if (inputEl.value.trim()) {
+                inputEl.setAttribute('aria-invalid', 'false');
+              }
+              const nomeOk = Boolean(document.getElementById('nome')?.value.trim());
+              const empresaOk = Boolean(document.getElementById('empresa')?.value.trim());
+              const outroOk = dorField?.value !== 'Outro' || Boolean(dorOutroField?.value.trim());
+              if (nomeOk && empresaOk && outroOk) {
+                clearFormError();
+              }
+            });
+          });
+
+          form.addEventListener('submit', (event) => {
+            event.preventDefault();
+
+            const nomeInput = document.getElementById('nome');
+            const empresaInput = document.getElementById('empresa');
+            const dorSelect = document.getElementById('dor');
+            const dorOutroInput = document.getElementById('dorOutro');
+            const programaSelect = document.getElementById('programa');
+            const mensagemInput = document.getElementById('mensagem');
+
+            const nome = nomeInput?.value.trim() ?? '';
+            const empresa = empresaInput?.value.trim() ?? '';
+            const dor = dorSelect?.value ?? '';
+            const dorOutro = dorOutroInput?.value.trim() ?? '';
+            const programa = programaSelect?.value ?? '';
+            const mensagem = mensagemInput?.value.trim() ?? '';
+
+            const isOutro = dor === 'Outro';
+            nomeInput?.setAttribute('aria-invalid', String(!nome));
+            empresaInput?.setAttribute('aria-invalid', String(!empresa));
+            dorOutroInput?.setAttribute('aria-invalid', String(isOutro && !dorOutro));
+
+            if (!nome || !empresa || (isOutro && !dorOutro)) {
+              feedback.className = 'form-feedback is-error';
+              feedback.textContent =
+                isOutro && nome && empresa && !dorOutro
+                  ? 'Por favor, descreva o que mais pesa na sua rotina antes de abrir o WhatsApp.'
+                  : 'Por favor, preencha seu nome e sua empresa ou atividade para abrir a conversa no WhatsApp.';
+
+              if (!nome) nomeInput?.focus();
+              else if (!empresa) empresaInput?.focus();
+              else if (isOutro && !dorOutro) dorOutroInput?.focus();
+              return;
+            }
+
+            const dorTexto = isOutro && dorOutro ? `Outro — ${dorOutro}` : dor;
+            const lines = [
+              'Olá, Manhã! Gostaria de agendar uma conversa de 15 minutos sobre os Programas da A.R.',
+              '',
+              `Seu nome: ${nome}`,
+              `Empresa ou atividade: ${empresa}`,
+              `O que mais pesa na sua rotina hoje?: ${dorTexto}`,
+              `Programa de interesse: ${programa}`,
+            ];
+
+            if (mensagem) {
+              lines.push(`Mensagem: ${mensagem}`);
+            }
+
+            const whatsappUrl = `https://wa.me/5548991224641?text=${encodeURIComponent(lines.join('\n'))}`;
+
+            feedback.className = 'form-feedback is-success';
+            feedback.textContent = 'Mensagem pronta! Se o WhatsApp não abrir automaticamente, ';
+
+            const fallbackLink = document.createElement('a');
+            fallbackLink.href = whatsappUrl;
+            fallbackLink.target = '_blank';
+            fallbackLink.rel = 'noopener noreferrer';
+            fallbackLink.textContent = 'clique aqui para abrir no WhatsApp';
+            feedback.appendChild(fallbackLink);
+            feedback.appendChild(document.createTextNode('.'));
+
+            const tempLink = document.createElement('a');
+            tempLink.href = whatsappUrl;
+            tempLink.target = '_blank';
+            tempLink.rel = 'noopener noreferrer';
+            tempLink.style.display = 'none';
+            document.body.appendChild(tempLink);
+            tempLink.click();
+            document.body.removeChild(tempLink);
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
